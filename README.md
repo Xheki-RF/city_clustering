@@ -1,2 +1,1 @@
-In this project I am clustering the cities of Russia using different clustering algorithms.
-Creating my own metric for evaluating clustering score and writing a function which fixes clusters overlapping each other.
+This notebook explores and compares multiple clustering algorithms applied to geospatial and population data. It includes data preprocessing, feature scaling, cluster quality evaluation and visualization of cluster boundaries. Algorithms such as K-Means, Spectral Clustering, BIRCH, Agglomerative Clustering, Mean Shift and Gaussian Mixture Models are evaluated to identify optimal clustering configurations based on population deviation metrics. In process of work, an additional algorithm was written, which fixes clusters overlapping each other.
